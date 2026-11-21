@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BusinessMaker のアプリ</title>
+  <meta name="description" content="BusinessMaker が開発・提供しているスマートフォンアプリの一覧です。各アプリの紹介・サポート・プライバシーポリシーはこちらから。">
+  <style>
+    /*
+      VOICE: 落ち着いた案内板。アプリが増えても読みやすい一覧
+      IDEA: 夜空のアプリ棚。アプリごとに1枚のカード
+      PICTURE: 各アプリのアイコンを大きく
+      COLOUR and TYPE: 紺の地に白い文字、アクセントは青緑
+      LAYOUT: 見出し → カードの並び（スマホは1列）
+    */
+    :root { color-scheme: light dark; --bg: light-dark(#f4f6fb, #0e1430); --card: light-dark(#ffffff, #1b2350); --line: light-dark(#dde2f0, #2b3670); --ink: light-dark(#16193a, #eef1ff); --dim: light-dark(#5a6188, #a7afd8); --accent: light-dark(#127a6e, #5fd4c4); }
+    :root[data-theme=light] { color-scheme: light; } :root[data-theme=dark] { color-scheme: dark; }
+    * { box-sizing: border-box; min-width: 0; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.7 -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Noto Sans JP", sans-serif; overflow-x: clip; }
+    a { color: var(--accent); }
+    .wrap { max-width: 980px; margin: 0 auto; padding: clamp(28px, 5vw, 64px) max(5vw, 16px); }
+    h1 { font-size: clamp(28px, 4vw, 40px); line-height: 1.2; margin: 0 0 8px; text-wrap: balance; }
+    .lead { color: var(--dim); margin: 0 0 32px; }
+    .apps { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 16px; list-style: none; padding: 0; margin: 0; }
+    .app { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 20px; display: grid; grid-template-columns: 72px 1fr; gap: 16px; align-items: start; }
+    .app img { width: 72px; height: 72px; border-radius: 16px; }
+    .app h2 { font-size: 19px; margin: 2px 0 4px; }
+    .app p { margin: 0 0 10px; color: var(--dim); font-size: 14px; }
+    .links { display: flex; flex-wrap: wrap; gap: 8px 14px; font-size: 14px; }
+    .links a { text-decoration: none; padding: 6px 0; }
+    .links a:hover { text-decoration: underline; }
+    footer { color: var(--dim); font-size: 13px; margin-top: 48px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>BusinessMaker のアプリ</h1>
+    <p class="lead">BusinessMaker が開発・提供しているアプリの一覧です。各アプリの紹介・サポート（お問い合わせ）・プライバシーポリシーはこちらからご覧いただけます。</p>
+    <ul class="apps">
+      <li class="app">
+        <img src="ibiki-tonton/img/icon.png" alt="AIいびきトントンのアイコン">
+        <div>
+          <h2>AIいびきトントン</h2>
+          <p>AIがいびきを聞き分けて、iPhoneやApple Watchが振動でお知らせ。</p>
+          <div class="links">
+            <a href="ibiki-tonton/">紹介</a>
+            <a href="ibiki-tonton/support.html">サポート</a>
+            <a href="ibiki-tonton/privacy.html">プライバシーポリシー</a>
+          </div>
+        </div>
+      </li>
+    </ul>
+    <footer>
+      <p>お問い合わせ：kimurabusinessmake@gmail.com</p>
+      <p>© BusinessMaker（<a href="https://businessmaker.net">businessmaker.net</a>）</p>
+    </footer>
+  </main>
+</body>
+</html>
